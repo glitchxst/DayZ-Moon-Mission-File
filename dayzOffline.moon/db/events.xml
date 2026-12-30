@@ -1,0 +1,1241 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<events>
+    <event name="InfectedMoonHabitat1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat4">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat5">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat6">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat7">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat8">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat9">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat10">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat11">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHabitat12">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Firefighter"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial4">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial5">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial6">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonIndustrial7">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_HeavyIndustry"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="25" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonCommand1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonCommand2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonCommand3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonCommand4">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonMedic1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="100" type="Zombie_Astro_Paramedic"/>
+        </children>
+    </event>
+    <event name="InfectedMoonMedic2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="100" type="Zombie_Astro_Paramedic"/>
+        </children>
+    </event>
+    <event name="InfectedMoonMedic3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="100" type="Zombie_Astro_Paramedic"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote4">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote5">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote6">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonRemote7">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="34" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="33" type="Zombie_Astro_BlueCollar"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk4">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk5">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk6">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk7">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonHighRisk8">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="InfectedMoonCrash">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="50" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="50" type="Zombie_Astro_Paramedic"/>
+        </children>
+    </event>
+    <event name="StaticMoonLander">
+        <nominal>3</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3600</lifetime>
+        <restock>0</restock>
+        <saferadius>300</saferadius>
+        <distanceradius>750</distanceradius>
+        <cleanupradius>300</cleanupradius>
+        <secondary>InfectedMoonCrash</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="8" lootmin="5" max="1" min="1" type="Wreck_Moon_USSRLander"/>
+            <child lootmax="8" lootmin="5" max="1" min="1" type="Wreck_Moon_USSRLander_Crashed"/>
+            <child lootmax="8" lootmin="5" max="1" min="1" type="Wreck_Moon_NASALander"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft1">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft1">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft1</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft2">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft2">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft2</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft3">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft3">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft3</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft4">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft4">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft4</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft5">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft5">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft5</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft6">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft6">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft6</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft7">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft7">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft7</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="InfectedMoonUndercroft8">
+        <nominal>50</nominal>
+        <min>25</min>
+        <max>250</max>
+        <lifetime>3</lifetime>
+        <restock>0</restock>
+        <saferadius>100</saferadius>
+        <distanceradius>50</distanceradius>
+        <cleanupradius>100</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>player</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_Default"/>
+            <child lootmax="5" lootmin="0" max="0" min="15" type="Zombie_Astro_OffshoreWorker"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Paramedic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_BlueCollar"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Mechanic"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_Firefighter"/>
+            <child lootmax="5" lootmin="0" max="0" min="14" type="Zombie_Astro_HeavyIndustry"/>
+        </children>
+    </event>
+    <event name="StaticMoonUndercroft8">
+        <nominal>1</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>3888000</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>0</cleanupradius>
+        <secondary>InfectedMoonUndercroft8</secondary>
+        <flags deletable="1" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="1" min="1" type="land_moonloot_food"/>
+        </children>
+    </event>
+    <event name="VehicleMoonBuggy">
+        <nominal>10</nominal>
+        <min>8</min>
+        <max>12</max>
+        <lifetime>300</lifetime>
+        <restock>0</restock>
+        <saferadius>500</saferadius>
+        <distanceradius>100</distanceradius>
+        <cleanupradius>200</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="1"/>
+        <position>fixed</position>
+        <limit>child</limit>
+        <active>1</active>
+        <children>
+            <child lootmax="0" lootmin="0" max="12" min="8" type="MBM_MoonBuggy"/>
+        </children>
+    </event>
+    <event name="Loot">
+        <nominal>0</nominal>
+        <min>0</min>
+        <max>0</max>
+        <lifetime>0</lifetime>
+        <restock>0</restock>
+        <saferadius>0</saferadius>
+        <distanceradius>0</distanceradius>
+        <cleanupradius>50</cleanupradius>
+        <flags deletable="0" init_random="0" remove_damaged="0"/>
+        <position>fixed</position>
+        <limit>custom</limit>
+        <active>1</active>
+        <children/>
+    </event>
+</events>

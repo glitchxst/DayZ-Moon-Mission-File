@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <!-- Habitat -->
+    <territory color="4283409407">
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="2" dmax="5" x="954" z="3580" r="50"/> <!-- 750 m S of Thaw: 2 habitats, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="5" dmax="9" x="1280" z="4218" r="79"/> <!-- Thaw: 6 habitats, 3 workshops, 3 command buildings or large habitats, 23 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="5" dmax="9" x="1255" z="4311" r="76"/> <!-- Thaw: 7 habitats, 5 workshops, 2 command buildings or large habitats, 28 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="2" dmax="5" x="1767" z="4007" r="50"/> <!-- 360 m W of Antigone: 2 habitats, 1 command building or large habitat -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="5" dmax="9" x="1916" z="4058" r="64"/> <!-- 220 m W of Antigone: 6 habitats, 3 workshops, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="5" dmax="9" x="1549" z="4295" r="69"/> <!-- 320 m E of Thaw: 5 habitats, 3 command buildings or large habitats, 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="2" dmax="5" x="1793" z="4294" r="50"/> <!-- 450 m NW of Antigone: 3 habitats, 2 workshops -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="1" dmax="4" x="1988" z="3904" r="50"/> <!-- 150 m SW of Antigone: 2 habitats -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="3" dmax="7" x="2251" z="4060" r="86"/> <!-- 150 m NE of Antigone: 1 habitat, 24 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="2" dmax="5" x="2014" z="4142" r="50"/> <!-- 190 m NW of Antigone: 2 habitats, 1 command building or large habitat -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="1" dmax="4" x="2126" z="4282" r="50"/> <!-- 300 m N of Antigone: 3 habitats -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="3" dmax="7" x="1078" z="4514" r="52"/> <!-- 280 m NW of Thaw: 3 habitats, 2 workshops, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="2" dmax="5" x="1146" z="5106" r="50"/> <!-- 320 m S of First Light: 3 habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="1" dmax="4" x="1357" z="5061" r="50"/> <!-- 430 m SE of First Light: 3 habitats -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="5" dmax="9" x="1745" z="5032" r="64"/> <!-- Annex B: 6 habitats, 3 workshops, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="1" dmax="4" x="1985" z="4705" r="50"/> <!-- 320 m SE of Annex B: 1 habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="3" dmax="7" x="2446" z="4820" r="72"/> <!-- 490 m W of Prospect's Drift: 5 habitats, 1 workshop, 1 command building or large habitat, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="3" dmax="7" x="2108" z="5124" r="50"/> <!-- 310 m NE of Annex B: 4 habitats, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="2" dmax="5" x="2367" z="5069" r="50"/> <!-- 480 m S of The Drop: 2 habitats, 2 workshops, 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="5" dmax="9" x="3808" z="3755" r="73"/> <!-- 290 m SE of Holdout: 9 habitats, 1 command building or large habitat, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="3" dmax="7" x="3497" z="4152" r="61"/> <!-- 220 m NW of Holdout: 4 habitats, 1 workshop, 1 command building or large habitat, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="2" dmax="5" x="3274" z="4452" r="50"/> <!-- 420 m SE of Prospect's Drift: 3 habitats, 2 workshops -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="5" dmax="9" x="3818" z="4397" r="64"/> <!-- 360 m SW of Threshold: 6 habitats, 3 workshops, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="3" dmax="7" x="2719" z="4585" r="50"/> <!-- 190 m W of Prospect's Drift: 3 habitats, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="3" dmax="7" x="3078" z="4831" r="65"/> <!-- 260 m NE of Prospect's Drift: 5 habitats, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="1" dmax="4" x="2837" z="5038" r="50"/> <!-- 400 m N of Prospect's Drift: 2 habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="3" dmax="7" x="3803" z="4636" r="62"/> <!-- 270 m W of Threshold: 3 habitats, 2 workshops, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="3" dmax="7" x="3855" z="4688" r="61"/> <!-- 220 m W of Threshold: 2 habitats, 3 workshops, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="5" dmax="9" x="3493" z="4783" r="72"/> <!-- 550 m S of Vanishing Point: 7 habitats, 3 command buildings or large habitats, 31 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="1" dmax="4" x="3839" z="4971" r="50"/> <!-- 390 m NW of Threshold: 1 habitat, 1 workshop, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="3" dmax="7" x="962" z="5150" r="50"/> <!-- 310 m SW of First Light: 3 habitats, 2 workshops, 1 command building or large habitat, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="2" dmax="5" x="965" z="5300" r="50"/> <!-- 200 m SW of First Light: 2 habitats, 1 workshop, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="5" dmax="9" x="1121" z="5341" r="74"/> <!-- First Light: 9 habitats, 3 workshops, 2 command buildings or large habitats, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="1" dmax="4" x="1032" z="5423" r="50"/> <!-- First Light: 3 habitats -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="2" dmax="5" x="904" z="5755" r="50"/> <!-- 400 m NW of First Light: 4 habitats, 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="2" dmax="5" x="1114" z="5656" r="50"/> <!-- 240 m N of First Light: 3 habitats, 1 command building or large habitat -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="2" dmax="5" x="1614" z="5760" r="50"/> <!-- 600 m NE of First Light: 2 habitats, 1 command building or large habitat, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="2" dmax="5" x="1378" z="6229" r="50"/> <!-- 330 m S of Ballast: 3 habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="1" dmax="3" x="1885" z="6120" r="50"/> <!-- 690 m SE of Ballast: 1 habitat, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="1" dmax="4" x="1801" z="6394" r="50"/> <!-- 480 m E of Ballast: 3 habitats -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="3" dmax="7" x="2184" z="5804" r="50"/> <!-- 320 m NW of The Drop: 2 habitats, 1 command building or large habitat, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="3" dmax="7" x="2531" z="5939" r="50"/> <!-- 420 m N of The Drop: 3 habitats, 2 command buildings or large habitats, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="3" dmax="7" x="2171" z="5990" r="50"/> <!-- 490 m NW of The Drop: 3 habitats, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="5" dmax="9" x="2059" z="6175" r="82"/> <!-- 620 m W of Silent Witness: 11 habitats, 1 workshop, 1 command building or large habitat, 21 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="2" dmax="5" x="1394" z="6797" r="50"/> <!-- 250 m N of Ballast: 4 habitats, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="3" dmax="7" x="2500" z="6502" r="89"/> <!-- 170 m NW of Silent Witness: 2 habitats, 1 workshop, 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="2" dmax="5" x="2589" z="6453" r="66"/> <!-- Silent Witness: 1 habitat, 1 workshop, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="3" dmax="7" x="2083" z="6714" r="50"/> <!-- 630 m NW of Silent Witness: 1 habitat, 1 workshop, 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="3" dmax="7" x="1164" z="7070" r="50"/> <!-- 390 m S of Parallax: 5 habitats, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="5" dmax="9" x="1138" z="7500" r="80"/> <!-- Parallax: 5 habitats, 4 workshops, 2 command buildings or large habitats, 33 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="1" dmax="4" x="1696" z="7302" r="50"/> <!-- 570 m E of Parallax: 2 habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="1" dmax="4" x="1757" z="7520" r="50"/> <!-- 420 m SW of Datum: 2 habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="1" dmax="4" x="1907" z="7525" r="50"/> <!-- 370 m S of Datum: 2 habitats, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="1" dmax="4" x="2310" z="7295" r="50"/> <!-- 710 m SE of Datum: 1 habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="3" dmax="7" x="2605" z="5577" r="65"/> <!-- 230 m E of The Drop: 3 habitats, 1 workshop, 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="3" dmax="7" x="2825" z="5732" r="50"/> <!-- 490 m NE of The Drop: 3 habitats, 1 command building or large habitat, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="2" dmax="5" x="3483" z="5230" r="57"/> <!-- Vanishing Point: 4 habitats, 1 command building or large habitat, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="5" dmax="9" x="3330" z="5437" r="82"/> <!-- 180 m NW of Vanishing Point: 8 habitats, 4 workshops, 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="5" dmax="9" x="4288" z="5459" r="85"/> <!-- 440 m W of Last Light: 9 habitats, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="2" dmax="5" x="4277" z="5752" r="50"/> <!-- 410 m S of The Crossing: 2 habitats, 1 command building or large habitat, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="5" dmax="9" x="4743" z="5425" r="87"/> <!-- Last Light: 6 habitats, 6 workshops, 37 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="2" dmax="5" x="4570" z="5737" r="69"/> <!-- 240 m NW of Last Light: 2 habitats, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="2" dmax="5" x="5000" z="5639" r="50"/> <!-- 280 m SW of The Narrows: 3 habitats, 1 command building or large habitat, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="2" dmax="5" x="2725" z="5931" r="50"/> <!-- 480 m S of Silent Witness: 4 habitats -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="2" dmax="5" x="2912" z="5953" r="50"/> <!-- 530 m SE of Silent Witness: 3 habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="1" dmax="4" x="3095" z="6017" r="50"/> <!-- 370 m W of Waystation: 2 habitats, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="3" dmax="7" x="3285" z="6144" r="77"/> <!-- 160 m W of Waystation: 7 habitats, 3 workshops, 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="3" dmax="7" x="3282" z="6041" r="56"/> <!-- 200 m SW of Waystation: 3 habitats, 17 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="3" dmax="7" x="3816" z="6003" r="50"/> <!-- 400 m E of Waystation: 3 habitats, 2 workshops, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="3" dmax="7" x="4392" z="6181" r="50"/> <!-- The Crossing: 4 habitats, 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="1" dmax="4" x="4027" z="6378" r="50"/> <!-- 470 m NW of The Crossing: 3 habitats -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="5" dmax="9" x="4553" z="6215" r="66"/> <!-- The Crossing: 5 habitats, 3 workshops, 17 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="2" dmax="5" x="3127" z="6518" r="57"/> <!-- 480 m NW of Waystation: 3 habitats, 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="5" dmax="9" x="3447" z="6458" r="68"/> <!-- 310 m N of Waystation: 7 habitats, 3 workshops, 26 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="1" dmax="4" x="3275" z="6905" r="50"/> <!-- 510 m S of Grand Exchange: 2 habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="3" dmax="7" x="4411" z="6723" r="68"/> <!-- 310 m SE of Undercroft: 2 habitats, 3 workshops, 12 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="1" dmax="4" x="3040" z="7094" r="50"/> <!-- 290 m S of Grand Exchange: 1 habitat, 1 workshop, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="5" dmax="9" x="3393" z="7448" r="87"/> <!-- 310 m E of Grand Exchange: 5 habitats, 4 workshops, 1 command building or large habitat, 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="2" dmax="5" x="4280" z="7109" r="50"/> <!-- 250 m NE of Undercroft: 3 habitats, 1 workshop, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="3" dmax="7" x="4160" z="7339" r="53"/> <!-- 230 m E of Deep Vein: 6 habitats, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="5" dmax="9" x="4464" z="7303" r="80"/> <!-- 520 m NE of Undercroft: 9 habitats, 5 workshops, 1 command building or large habitat, 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="3" dmax="7" x="5763" z="5464" r="63"/> <!-- Stasis: 4 habitats, 2 workshops, 2 command buildings or large habitats, 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="3" dmax="7" x="5640" z="5402" r="63"/> <!-- Stasis: 3 habitats, 2 workshops, 18 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="5" dmax="9" x="5960" z="5705" r="76"/> <!-- 360 m NE of Stasis: 5 habitats, 4 command buildings or large habitats, 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="2" dmax="5" x="5597" z="6488" r="50"/> <!-- 520 m E of Sentry: 2 habitats, 1 command building or large habitat -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="2" dmax="5" x="5694" z="6792" r="50"/> <!-- 490 m SW of Pioneer's Gate: 3 habitats, 1 workshop, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="3" dmax="7" x="5428" z="7004" r="58"/> <!-- 560 m NE of Sentry: 4 habitats, 3 workshops, 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="5" dmax="9" x="5991" z="7169" r="86"/> <!-- Pioneer's Gate: 9 habitats, 6 workshops, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="3" dmax="7" x="5946" z="7068" r="68"/> <!-- 150 m W of Pioneer's Gate: 5 habitats, 3 workshops, 2 command buildings or large habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="1" dmax="3" x="5873" z="7349" r="50"/> <!-- 350 m NW of Pioneer's Gate: 1 habitat -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="3" dmax="7" x="6012" z="7409" r="85"/> <!-- 340 m N of Pioneer's Gate: 8 habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="3" dmax="7" x="5983" z="7313" r="70"/> <!-- 260 m NW of Pioneer's Gate: 7 habitats, 1 command building or large habitat, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="3" dmax="7" x="1200" z="8153" r="65"/> <!-- 230 m SW of Depot 6: 4 habitats, 2 workshops, 1 command building or large habitat, 12 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="3" dmax="7" x="1344" z="7781" r="58"/> <!-- 380 m NE of Parallax: 3 habitats, 2 workshops, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat1" smin="0" smax="0" dmin="3" dmax="7" x="1893" z="7898" r="57"/> <!-- Datum: 4 habitats, 1 command building or large habitat, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="3" dmax="7" x="1905" z="7814" r="74"/> <!-- Datum: 6 habitats, 24 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="3" dmax="7" x="1786" z="7984" r="64"/> <!-- 180 m NW of Datum: 5 habitats, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="2" dmax="5" x="1858" z="8044" r="67"/> <!-- 170 m NW of Datum: 3 habitats, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="1" dmax="3" x="1798" z="7866" r="50"/> <!-- Datum: 1 habitat -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="3" dmax="7" x="1610" z="8095" r="70"/> <!-- 380 m SE of Depot 6: 6 habitats, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat7" smin="0" smax="0" dmin="2" dmax="5" x="1733" z="8190" r="50"/> <!-- 360 m NW of Datum: 4 habitats, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="2" dmax="5" x="2218" z="7720" r="50"/> <!-- 330 m SE of Datum: 3 habitats, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat6" smin="0" smax="0" dmin="2" dmax="5" x="2495" z="7814" r="50"/> <!-- 560 m E of Datum: 2 habitats, 1 command building or large habitat, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat8" smin="0" smax="0" dmin="1" dmax="4" x="2002" z="7935" r="50"/> <!-- Datum: 2 habitats -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="2" dmax="5" x="1980" z="8108" r="61"/> <!-- 220 m N of Datum: 3 habitats, 1 command building or large habitat, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat10" smin="0" smax="0" dmin="1" dmax="4" x="1974" z="8261" r="50"/> <!-- 370 m N of Datum: 2 habitats -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="5" dmax="9" x="1181" z="8392" r="75"/> <!-- 160 m W of Depot 6: 5 habitats, 1 workshop, 1 command building or large habitat, 21 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat11" smin="0" smax="0" dmin="2" dmax="5" x="1782" z="8458" r="50"/> <!-- 470 m E of Depot 6: 3 habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat12" smin="0" smax="0" dmin="2" dmax="5" x="1554" z="8916" r="50"/> <!-- 180 m W of Baseline: 3 habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="2" dmax="5" x="1714" z="8839" r="50"/> <!-- Baseline: 4 habitats, 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat9" smin="0" smax="0" dmin="2" dmax="5" x="2122" z="8417" r="50"/> <!-- 550 m N of Datum: 2 habitats, 1 command building or large habitat, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="2" dmax="5" x="1652" z="9051" r="50"/> <!-- Baseline: 3 habitats, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat2" smin="0" smax="0" dmin="5" dmax="9" x="3121" z="7871" r="73"/> <!-- 490 m N of Grand Exchange: 9 habitats, 1 command building or large habitat, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat4" smin="0" smax="0" dmin="2" dmax="5" x="3569" z="7814" r="50"/> <!-- 560 m NW of Deep Vein: 3 habitats, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat3" smin="0" smax="0" dmin="3" dmax="7" x="3700" z="7826" r="74"/> <!-- 490 m NW of Deep Vein: 6 habitats, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonHabitat5" smin="0" smax="0" dmin="2" dmax="5" x="3709" z="8089" r="50"/> <!-- 730 m N of Deep Vein: 4 habitats -->
+    </territory>
+    <!-- Industrial -->
+    <territory color="4294942528">
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="3" dmax="7" x="894" z="3013" r="62"/> <!-- 1310 m S of Thaw: 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="2" dmax="5" x="1835" z="3833" r="50"/> <!-- 320 m SW of Antigone: 2 habitats, 3 workshops, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="3" dmax="7" x="1070" z="4115" r="50"/> <!-- 230 m SW of Thaw: 1 habitat, 2 workshops, 1 command building or large habitat, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="5" dmax="9" x="1167" z="4262" r="81"/> <!-- Thaw: 3 habitats, 5 workshops, 20 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="2" dmax="5" x="1306" z="4445" r="50"/> <!-- 180 m NE of Thaw: 3 workshops, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="3" dmax="7" x="2152" z="4041" r="87"/> <!-- Antigone: 2 workshops, 19 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="5" dmax="9" x="2336" z="4052" r="82"/> <!-- 220 m E of Antigone: 2 habitats, 6 workshops, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="3" dmax="7" x="2601" z="5043" r="63"/> <!-- 500 m NW of Prospect's Drift: 3 habitats, 6 workshops, 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="5" dmax="9" x="3382" z="3818" r="56"/> <!-- 340 m SW of Holdout: 4 habitats, 6 workshops, 1 command building or large habitat, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="1" dmax="4" x="2852" z="4338" r="50"/> <!-- 310 m S of Prospect's Drift: 2 workshops, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="2" dmax="5" x="3825" z="4517" r="74"/> <!-- 280 m SW of Threshold: 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="1" dmax="4" x="4402" z="5024" r="50"/> <!-- 210 m W of Surveyor: 3 workshops -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="1" dmax="4" x="5247" z="5114" r="50"/> <!-- Blind Fall: 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="1" dmax="4" x="1381" z="5376" r="50"/> <!-- 260 m E of First Light: 3 workshops, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="1367" z="5617" r="67"/> <!-- 310 m NE of First Light: 3 habitats, 4 workshops, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="1" dmax="4" x="1907" z="5646" r="50"/> <!-- 480 m W of The Drop: 2 workshops, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="3" dmax="7" x="1171" z="6056" r="82"/> <!-- 530 m S of Ballast: 34 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="3" dmax="7" x="1170" z="6126" r="83"/> <!-- 460 m S of Ballast: 30 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="1" dmax="4" x="1471" z="6379" r="50"/> <!-- 210 m SE of Ballast: 2 workshops, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="3" dmax="7" x="2256" z="6173" r="50"/> <!-- 450 m SW of Silent Witness: 2 habitats, 4 workshops, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="1168" z="6532" r="87"/> <!-- 180 m W of Ballast: 23 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="3" dmax="7" x="1032" z="6895" r="51"/> <!-- 460 m NW of Ballast: 3 habitats, 4 workshops, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="1" dmax="4" x="1348" z="6457" r="50"/> <!-- Ballast: 2 workshops, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="2" dmax="5" x="1590" z="6519" r="76"/> <!-- 250 m E of Ballast: 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="1" dmax="4" x="1486" z="6488" r="54"/> <!-- 150 m SE of Ballast: 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="2" dmax="5" x="2606" z="6541" r="63"/> <!-- Silent Witness: 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="5" dmax="9" x="1072" z="7437" r="78"/> <!-- Parallax: 4 habitats, 4 workshops, 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="2" dmax="5" x="1038" z="7555" r="50"/> <!-- Parallax: 2 workshops, 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="2" dmax="5" x="1474" z="7139" r="50"/> <!-- 460 m SE of Parallax: 3 workshops, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="3" dmax="7" x="1454" z="7474" r="63"/> <!-- 310 m E of Parallax: 4 habitats, 4 workshops, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="3" dmax="7" x="1427" z="7364" r="74"/> <!-- 300 m E of Parallax: 4 habitats, 5 workshops, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="2" dmax="5" x="1333" z="7590" r="50"/> <!-- 230 m NE of Parallax: 2 workshops, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="1" dmax="4" x="2947" z="5731" r="50"/> <!-- 600 m E of The Drop: 3 workshops -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="3" dmax="7" x="3800" z="5501" r="51"/> <!-- 370 m NE of Vanishing Point: 2 workshops, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="3716" z="5514" r="67"/> <!-- 310 m NE of Vanishing Point: 5 workshops, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="3" dmax="7" x="4531" z="5789" r="55"/> <!-- 310 m NW of Last Light: 1 habitat, 3 workshops, 1 command building or large habitat, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="2" dmax="5" x="2853" z="5893" r="50"/> <!-- 560 m SE of Silent Witness: 1 workshop, 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="3" dmax="7" x="4157" z="5980" r="75"/> <!-- 320 m SW of The Crossing: 2 habitats, 4 workshops, 19 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="4979" z="5928" r="55"/> <!-- 260 m NW of The Narrows: 3 habitats, 5 workshops, 1 command building or large habitat, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="3" dmax="7" x="4874" z="6278" r="57"/> <!-- 350 m SW of Sentry: 6 workshops, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="3" dmax="7" x="2721" z="6495" r="79"/> <!-- Silent Witness: 3 workshops, 2 command buildings or large habitats, 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="3" dmax="7" x="3436" z="6553" r="50"/> <!-- 400 m N of Waystation: 1 habitat, 3 workshops, 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="4334" z="6782" r="76"/> <!-- 210 m SE of Undercroft: 1 habitat, 4 workshops, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="5" dmax="9" x="4555" z="6455" r="85"/> <!-- 340 m N of The Crossing: 3 habitats, 9 workshops, 25 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="1" dmax="4" x="2653" z="7350" r="50"/> <!-- 440 m W of Grand Exchange: 1 workshop, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="5" dmax="9" x="3014" z="7318" r="68"/> <!-- Grand Exchange: 4 habitats, 8 workshops, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="3051" z="7241" r="70"/> <!-- Grand Exchange: 1 habitat, 4 workshops, 17 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="3" dmax="7" x="3097" z="7318" r="68"/> <!-- Grand Exchange: 2 habitats, 7 workshops, 1 command building or large habitat, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="1" dmax="4" x="2924" z="7247" r="50"/> <!-- 210 m SW of Grand Exchange: 1 workshop, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="5" dmax="9" x="2650" z="7625" r="72"/> <!-- 510 m NW of Grand Exchange: 4 habitats, 6 workshops, 18 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="1" dmax="4" x="4001" z="7269" r="50"/> <!-- Deep Vein: 8 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="2" dmax="5" x="4989" z="7376" r="52"/> <!-- The Spine: 4 workshops -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="2" dmax="5" x="4925" z="7299" r="55"/> <!-- 180 m SW of The Spine: 1 workshop, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="3" dmax="7" x="5028" z="7298" r="62"/> <!-- 170 m S of The Spine: 4 workshops, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="1" dmax="4" x="5057" z="7399" r="50"/> <!-- The Spine: 1 workshop, 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="5" dmax="9" x="5742" z="5366" r="71"/> <!-- Stasis: 2 habitats, 8 workshops, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="2" dmax="5" x="5655" z="5489" r="53"/> <!-- Stasis: 4 workshops, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="2" dmax="5" x="5707" z="5557" r="53"/> <!-- Stasis: 3 workshops, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="3" dmax="7" x="5339" z="5771" r="51"/> <!-- The Narrows: 3 workshops, 12 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="2" dmax="5" x="5160" z="5775" r="50"/> <!-- The Narrows: 1 habitat, 12 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="1" dmax="4" x="5158" z="5895" r="50"/> <!-- The Narrows: 2 workshops -->
+        <zone name="InfectedMoonIndustrial7" smin="0" smax="0" dmin="2" dmax="5" x="5475" z="6656" r="50"/> <!-- 400 m E of Sentry: 1 habitat, 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="2" dmax="5" x="5225" z="6789" r="50"/> <!-- 270 m NE of Sentry: 1 workshop, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="2" dmax="5" x="5958" z="6459" r="74"/> <!-- 640 m S of Pioneer's Gate: 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="2" dmax="5" x="6082" z="6486" r="50"/> <!-- 590 m S of Pioneer's Gate: 3 workshops -->
+        <zone name="InfectedMoonIndustrial6" smin="0" smax="0" dmin="1" dmax="4" x="5957" z="6917" r="63"/> <!-- 210 m SW of Pioneer's Gate: 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="3" dmax="7" x="6020" z="7011" r="65"/> <!-- Pioneer's Gate: 1 habitat, 5 workshops, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial5" smin="0" smax="0" dmin="3" dmax="7" x="6130" z="7384" r="58"/> <!-- 310 m N of Pioneer's Gate: 2 habitats, 4 workshops, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="2" dmax="5" x="1944" z="8017" r="73"/> <!-- Datum: 1 habitat, 1 workshop, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial2" smin="0" smax="0" dmin="3" dmax="7" x="1321" z="8487" r="60"/> <!-- Depot 6: 3 habitats, 3 workshops, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial3" smin="0" smax="0" dmin="3" dmax="7" x="1332" z="8379" r="77"/> <!-- Depot 6: 3 workshops, 31 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial4" smin="0" smax="0" dmin="3" dmax="7" x="1615" z="8370" r="53"/> <!-- 290 m E of Depot 6: 2 habitats, 5 workshops, 10 containers, crates and loose spots -->
+        <zone name="InfectedMoonIndustrial1" smin="0" smax="0" dmin="3" dmax="7" x="3193" z="7903" r="60"/> <!-- 530 m N of Grand Exchange: 6 workshops, 3 containers, crates and loose spots -->
+    </territory>
+    <!-- Command -->
+    <territory color="4290021631">
+        <zone name="InfectedMoonCommand1" smin="0" smax="0" dmin="3" dmax="7" x="1220" z="4395" r="76"/> <!-- Thaw: 3 habitats, 3 workshops, 2 command buildings or large habitats, 13 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand2" smin="0" smax="0" dmin="1" dmax="3" x="2329" z="3844" r="50"/> <!-- 250 m SE of Antigone: 1 command building or large habitat -->
+        <zone name="InfectedMoonCommand1" smin="0" smax="0" dmin="2" dmax="5" x="1873" z="5029" r="50"/> <!-- Annex B: 1 workshop, 1 command building or large habitat, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand3" smin="0" smax="0" dmin="2" dmax="5" x="4528" z="5024" r="50"/> <!-- Surveyor: 3 command buildings or large habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand2" smin="0" smax="0" dmin="2" dmax="5" x="2372" z="5579" r="50"/> <!-- The Drop: 1 command building or large habitat, 12 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand3" smin="0" smax="0" dmin="1" dmax="4" x="1841" z="6352" r="50"/> <!-- 530 m E of Ballast: 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand4" smin="0" smax="0" dmin="3" dmax="7" x="1152" z="6472" r="68"/> <!-- 210 m SW of Ballast: 1 habitat, 1 command building or large habitat, 14 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand4" smin="0" smax="0" dmin="5" dmax="9" x="1188" z="7402" r="86"/> <!-- Parallax: 5 habitats, 5 workshops, 5 command buildings or large habitats, 30 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand1" smin="0" smax="0" dmin="2" dmax="5" x="3680" z="5814" r="50"/> <!-- 410 m SE of Waystation: 1 habitat, 1 command building or large habitat, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand1" smin="0" smax="0" dmin="3" dmax="7" x="2722" z="6610" r="62"/> <!-- 220 m NE of Silent Witness: 2 workshops, 3 command buildings or large habitats -->
+        <zone name="InfectedMoonCommand2" smin="0" smax="0" dmin="3" dmax="7" x="2633" z="7005" r="50"/> <!-- 590 m SW of Grand Exchange: 2 habitats, 2 command buildings or large habitats, 12 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand3" smin="0" smax="0" dmin="1" dmax="4" x="5052" z="6528" r="50"/> <!-- Sentry: 2 command buildings or large habitats -->
+        <zone name="InfectedMoonCommand4" smin="0" smax="0" dmin="1" dmax="4" x="4746" z="6706" r="50"/> <!-- Anchor: 2 command buildings or large habitats -->
+        <zone name="InfectedMoonCommand2" smin="0" smax="0" dmin="2" dmax="5" x="3121" z="7591" r="50"/> <!-- 210 m N of Grand Exchange: 1 habitat, 1 command building or large habitat, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand1" smin="0" smax="0" dmin="2" dmax="5" x="6508" z="5498" r="71"/> <!-- The Brink: 2 command buildings or large habitats, 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand2" smin="0" smax="0" dmin="3" dmax="7" x="6433" z="5315" r="80"/> <!-- The Brink: 3 workshops, 2 command buildings or large habitats, 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand3" smin="0" smax="0" dmin="5" dmax="9" x="6413" z="5437" r="81"/> <!-- The Brink: 3 workshops, 4 command buildings or large habitats, 20 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand4" smin="0" smax="0" dmin="3" dmax="7" x="6504" z="5382" r="66"/> <!-- The Brink: 1 habitat, 3 workshops, 2 command buildings or large habitats, 18 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand3" smin="0" smax="0" dmin="2" dmax="5" x="5978" z="6837" r="63"/> <!-- 270 m SW of Pioneer's Gate: 1 habitat, 1 command building or large habitat, 9 containers, crates and loose spots -->
+        <zone name="InfectedMoonCommand4" smin="0" smax="0" dmin="1" dmax="3" x="1722" z="8083" r="50"/> <!-- 290 m NW of Datum: 1 command building or large habitat -->
+        <zone name="InfectedMoonCommand1" smin="0" smax="0" dmin="2" dmax="5" x="4185" z="8624" r="50"/> <!-- 1250 m N of Deep Vein: 2 command buildings or large habitats, 6 containers, crates and loose spots -->
+    </territory>
+    <!-- Medic -->
+    <territory color="4283226468">
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="1" dmax="4" x="1189" z="4228" r="50"/> <!-- Thaw: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="1" dmax="4" x="1184" z="4329" r="50"/> <!-- Thaw: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="1" dmax="4" x="2340" z="4010" r="50"/> <!-- 220 m E of Antigone: 1 medical building -->
+        <zone name="InfectedMoonMedic3" smin="0" smax="0" dmin="1" dmax="4" x="2413" z="4816" r="50"/> <!-- 510 m W of Prospect's Drift: 1 medical building -->
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="1" dmax="4" x="3781" z="4636" r="50"/> <!-- 290 m W of Threshold: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="1" dmax="4" x="4542" z="5002" r="50"/> <!-- Surveyor: 1 medical building -->
+        <zone name="InfectedMoonMedic3" smin="0" smax="0" dmin="1" dmax="4" x="2164" z="5982" r="50"/> <!-- 490 m NW of The Drop: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="1" dmax="4" x="1230" z="7455" r="50"/> <!-- Parallax: 1 medical building -->
+        <zone name="InfectedMoonMedic3" smin="0" smax="0" dmin="1" dmax="4" x="1129" z="7450" r="50"/> <!-- Parallax: 1 medical building -->
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="2" dmax="5" x="3364" z="5483" r="50"/> <!-- 190 m NW of Vanishing Point: 2 medical buildings -->
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="2" dmax="5" x="4570" z="6227" r="50"/> <!-- 160 m NE of The Crossing: 2 medical buildings -->
+        <zone name="InfectedMoonMedic3" smin="0" smax="0" dmin="1" dmax="4" x="4846" z="6301" r="50"/> <!-- 350 m SW of Sentry: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="2" dmax="5" x="3432" z="7451" r="50"/> <!-- 350 m E of Grand Exchange: 2 medical buildings -->
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="1" dmax="4" x="5039" z="7324" r="50"/> <!-- The Spine: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="1" dmax="4" x="4920" z="7383" r="50"/> <!-- The Spine: 1 workshop, 1 medical building -->
+        <zone name="InfectedMoonMedic3" smin="0" smax="0" dmin="1" dmax="4" x="6461" z="5326" r="50"/> <!-- The Brink: 1 medical building -->
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="1" dmax="4" x="6469" z="5401" r="50"/> <!-- The Brink: 1 medical building -->
+        <zone name="InfectedMoonMedic1" smin="0" smax="0" dmin="1" dmax="4" x="1221" z="8152" r="50"/> <!-- 220 m SW of Depot 6: 1 medical building -->
+        <zone name="InfectedMoonMedic2" smin="0" smax="0" dmin="1" dmax="4" x="1866" z="8014" r="50"/> <!-- Datum: 1 medical building -->
+        <zone name="InfectedMoonMedic3" smin="0" smax="0" dmin="1" dmax="4" x="1207" z="8383" r="50"/> <!-- Depot 6: 1 medical building -->
+    </territory>
+    <!-- Remote -->
+    <territory color="4291611852">
+        <zone name="InfectedMoonRemote4" smin="0" smax="0" dmin="1" dmax="3" x="1167" z="3593" r="50"/> <!-- 690 m S of Thaw: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote6" smin="0" smax="0" dmin="1" dmax="3" x="1181" z="4744" r="50"/> <!-- 460 m N of Thaw: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote7" smin="0" smax="0" dmin="1" dmax="3" x="1386" z="4531" r="50"/> <!-- 300 m NE of Thaw: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote5" smin="0" smax="0" dmin="1" dmax="3" x="1915" z="4705" r="50"/> <!-- 300 m S of Annex B: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote1" smin="0" smax="0" dmin="1" dmax="3" x="2538" z="4508" r="50"/> <!-- 380 m W of Prospect's Drift: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote7" smin="0" smax="0" dmin="1" dmax="3" x="4779" z="5039" r="50"/> <!-- 190 m E of Surveyor: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote2" smin="0" smax="0" dmin="1" dmax="3" x="1261" z="5277" r="50"/> <!-- 200 m SE of First Light: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote3" smin="0" smax="0" dmin="1" dmax="3" x="1929" z="5223" r="50"/> <!-- 250 m NE of Annex B: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote2" smin="0" smax="0" dmin="1" dmax="3" x="1761" z="6240" r="50"/> <!-- 520 m SE of Ballast: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote7" smin="0" smax="0" dmin="1" dmax="3" x="2089" z="6355" r="50"/> <!-- 550 m W of Silent Witness: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote6" smin="0" smax="0" dmin="1" dmax="3" x="1989" z="6967" r="50"/> <!-- 760 m NE of Ballast: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote5" smin="0" smax="0" dmin="1" dmax="3" x="1065" z="7197" r="50"/> <!-- 270 m S of Parallax: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote4" smin="0" smax="0" dmin="1" dmax="3" x="1292" z="7386" r="50"/> <!-- 160 m SE of Parallax: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote7" smin="0" smax="0" dmin="1" dmax="3" x="1314" z="7443" r="50"/> <!-- 170 m E of Parallax: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote1" smin="0" smax="0" dmin="1" dmax="3" x="1910" z="7589" r="50"/> <!-- 310 m S of Datum: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote2" smin="0" smax="0" dmin="1" dmax="3" x="1940" z="7309" r="50"/> <!-- 590 m S of Datum: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote4" smin="0" smax="0" dmin="1" dmax="3" x="2072" z="7315" r="50"/> <!-- 600 m S of Datum: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote5" smin="0" smax="0" dmin="1" dmax="3" x="2338" z="7345" r="50"/> <!-- 680 m SE of Datum: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote3" smin="0" smax="0" dmin="1" dmax="3" x="1972" z="7388" r="50"/> <!-- 510 m S of Datum: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote6" smin="0" smax="0" dmin="1" dmax="3" x="3853" z="5575" r="50"/> <!-- 450 m NE of Vanishing Point: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote4" smin="0" smax="0" dmin="1" dmax="3" x="2891" z="5797" r="50"/> <!-- 570 m NE of The Drop: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote1" smin="0" smax="0" dmin="1" dmax="3" x="3683" z="6004" r="50"/> <!-- 280 m SE of Waystation: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote3" smin="0" smax="0" dmin="1" dmax="3" x="2778" z="6782" r="50"/> <!-- 400 m N of Silent Witness: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote1" smin="0" smax="0" dmin="1" dmax="3" x="3153" z="6759" r="50"/> <!-- 620 m S of Grand Exchange: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote4" smin="0" smax="0" dmin="1" dmax="3" x="3329" z="6755" r="50"/> <!-- 610 m N of Waystation: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote2" smin="0" smax="0" dmin="1" dmax="3" x="3481" z="6792" r="50"/> <!-- 640 m N of Waystation: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote5" smin="0" smax="0" dmin="1" dmax="3" x="4387" z="6454" r="50"/> <!-- 320 m N of The Crossing: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote2" smin="0" smax="0" dmin="1" dmax="3" x="2747" z="7307" r="50"/> <!-- 350 m W of Grand Exchange: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote5" smin="0" smax="0" dmin="1" dmax="3" x="5560" z="5538" r="50"/> <!-- 190 m NW of Stasis: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote6" smin="0" smax="0" dmin="1" dmax="3" x="6544" z="5279" r="50"/> <!-- 160 m SE of The Brink: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote1" smin="0" smax="0" dmin="1" dmax="3" x="5524" z="6183" r="50"/> <!-- 470 m NE of The Narrows: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote7" smin="0" smax="0" dmin="1" dmax="3" x="5837" z="7435" r="50"/> <!-- 440 m NW of Pioneer's Gate: 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote5" smin="0" smax="0" dmin="1" dmax="3" x="1691" z="7832" r="50"/> <!-- 250 m W of Datum: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote6" smin="0" smax="0" dmin="1" dmax="3" x="2024" z="7839" r="50"/> <!-- Datum: 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote7" smin="0" smax="0" dmin="1" dmax="3" x="2128" z="7843" r="50"/> <!-- 200 m E of Datum: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonRemote1" smin="0" smax="0" dmin="1" dmax="3" x="2166" z="8355" r="50"/> <!-- 510 m NE of Datum: 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonRemote2" smin="0" smax="0" dmin="2" dmax="5" x="3659" z="4007" r="70"/> <!-- Holdout: no loot -->
+        <zone name="InfectedMoonRemote3" smin="0" smax="0" dmin="2" dmax="5" x="3443" z="6153" r="70"/> <!-- Waystation: no loot -->
+        <zone name="InfectedMoonRemote3" smin="0" smax="0" dmin="2" dmax="5" x="3937" z="7398" r="70"/> <!-- Deep Vein: no loot -->
+        <zone name="InfectedMoonRemote4" smin="0" smax="0" dmin="2" dmax="5" x="2897" z="4640" r="70"/> <!-- Prospect's Drift: no loot -->
+        <zone name="InfectedMoonRemote3" smin="0" smax="0" dmin="2" dmax="5" x="4070" z="4655" r="70"/> <!-- Threshold: no loot -->
+        <zone name="InfectedMoonRemote6" smin="0" smax="0" dmin="2" dmax="5" x="5322" z="5148" r="70"/> <!-- Blind Fall: no loot -->
+    </territory>
+    <!-- HighRisk -->
+    <territory color="4294916912">
+        <zone name="InfectedMoonHighRisk1" smin="0" smax="0" dmin="2" dmax="6" x="986" z="1165" r="50"/> <!-- 3040 m S of Antigone: 7 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk2" smin="0" smax="0" dmin="2" dmax="4" x="1075" z="1137" r="50"/> <!-- 3030 m S of Antigone: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonHighRisk3" smin="0" smax="0" dmin="2" dmax="4" x="1020" z="1244" r="50"/> <!-- 2950 m S of Antigone: 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk4" smin="0" smax="0" dmin="3" dmax="7" x="924" z="1311" r="50"/> <!-- 2930 m SW of Antigone: 15 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk5" smin="0" smax="0" dmin="2" dmax="4" x="4177" z="2207" r="52"/> <!-- 1870 m S of Holdout: 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk6" smin="0" smax="0" dmin="3" dmax="7" x="4181" z="2368" r="70"/> <!-- 1720 m S of Holdout: 2 workshops, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk7" smin="0" smax="0" dmin="2" dmax="4" x="4152" z="2412" r="50"/> <!-- 1670 m S of Holdout: 1 container, crate or loose spot -->
+        <zone name="InfectedMoonHighRisk6" smin="0" smax="0" dmin="5" dmax="10" x="7016" z="3132" r="63"/> <!-- 2340 m S of The Brink: 3 workshops, 5 command buildings or large habitats, 4 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk7" smin="0" smax="0" dmin="5" dmax="10" x="8305" z="4176" r="55"/> <!-- 2220 m SE of The Brink: 3 workshops, 5 command buildings or large habitats, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk1" smin="0" smax="0" dmin="2" dmax="6" x="455" z="5523" r="50"/> <!-- 680 m W of First Light: 2 command buildings or large habitats -->
+        <zone name="InfectedMoonHighRisk2" smin="0" smax="0" dmin="3" dmax="7" x="455" z="5689" r="80"/> <!-- 720 m W of First Light: 16 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk3" smin="0" smax="0" dmin="2" dmax="6" x="455" z="5897" r="50"/> <!-- 820 m NW of First Light: 2 command buildings or large habitats -->
+        <zone name="InfectedMoonHighRisk8" smin="0" smax="0" dmin="8" dmax="13" x="8558" z="5307" r="76"/> <!-- 2100 m E of The Brink: 3 habitats, 3 workshops, 8 command buildings or large habitats, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk1" smin="0" smax="0" dmin="8" dmax="13" x="8541" z="7546" r="73"/> <!-- 2490 m E of Pioneer's Gate: 4 habitats, 3 workshops, 8 command buildings or large habitats, 5 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk1" smin="0" smax="0" dmin="3" dmax="7" x="4181" z="7875" r="50"/> <!-- 540 m NE of Deep Vein: 2 command buildings or large habitats, 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk2" smin="0" smax="0" dmin="2" dmax="6" x="3923" z="8193" r="50"/> <!-- 800 m N of Deep Vein: 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk3" smin="0" smax="0" dmin="2" dmax="6" x="4184" z="8199" r="50"/> <!-- 840 m N of Deep Vein: 6 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk4" smin="0" smax="0" dmin="3" dmax="7" x="4185" z="8346" r="85"/> <!-- 980 m N of Deep Vein: 2 workshops, 11 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk5" smin="0" smax="0" dmin="2" dmax="6" x="4458" z="8193" r="50"/> <!-- 910 m NW of The Spine: 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk6" smin="0" smax="0" dmin="2" dmax="6" x="3923" z="8323" r="50"/> <!-- 920 m N of Deep Vein: 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk7" smin="0" smax="0" dmin="2" dmax="6" x="4457" z="8323" r="50"/> <!-- 1020 m NW of The Spine: 1 command building or large habitat, 3 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk4" smin="0" smax="0" dmin="5" dmax="10" x="8036" z="8811" r="67"/> <!-- 2600 m NE of Pioneer's Gate: 1 habitat, 6 command buildings or large habitats, 1 container, crate or loose spot -->
+        <zone name="InfectedMoonHighRisk5" smin="0" smax="0" dmin="5" dmax="10" x="8118" z="8833" r="66"/> <!-- 2680 m NE of Pioneer's Gate: 3 habitats, 3 workshops, 3 command buildings or large habitats, 2 containers, crates and loose spots -->
+        <zone name="InfectedMoonHighRisk8" smin="0" smax="0" dmin="3" dmax="6" x="4198" z="2040" r="50"/> <!-- way into the southern crater: no loot -->
+        <zone name="InfectedMoonHighRisk8" smin="0" smax="0" dmin="3" dmax="6" x="4130" z="8500" r="40"/> <!-- way into the northern crater: no loot -->
+    </territory>
+</territory-type>

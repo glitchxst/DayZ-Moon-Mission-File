@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<eventposdef>
+    <event name="Loot" />
+    <event name="VehicleMoonBuggy">
+        <pos x="1745.0" z="8992.0" a="0" />
+        <pos x="1351.0" z="8357.0" a="0" />
+        <pos x="1933.0" z="7926.0" a="0" />
+        <pos x="3094.0" z="7357.0" a="0" />
+        <pos x="3927.0" z="7413.0" a="0" />
+        <pos x="4974.0" z="7418.0" a="0" />
+        <pos x="6123.0" z="7084.0" a="0" />
+        <pos x="4150.0" z="6836.0" a="0" />
+        <pos x="4770.0" z="6780.0" a="0" />
+        <pos x="5134.0" z="6583.0" a="0" />
+        <pos x="1351.0" z="6598.0" a="0" />
+        <pos x="2627.0" z="6423.0" a="0" />
+        <pos x="3413.0" z="6138.0" a="0" />
+        <pos x="4459.0" z="6134.0" a="0" />
+        <pos x="5174.0" z="5827.0" a="0" />
+        <pos x="2377.0" z="5513.0" a="0" />
+        <pos x="3455.0" z="5336.0" a="0" />
+        <pos x="4692.0" z="5545.0" a="0" />
+        <pos x="1153.0" z="5420.0" a="0" />
+        <pos x="1829.0" z="5049.0" a="0" />
+        <pos x="4636.0" z="5074.0" a="0" />
+        <pos x="5698.0" z="5420.0" a="0" />
+        <pos x="5313.0" z="5142.0" a="0" />
+        <pos x="2908.0" z="4655.0" a="0" />
+        <pos x="4045.0" z="4665.0" a="0" />
+        <pos x="2112.0" z="3996.0" a="0" />
+    </event>
+    <event name="StaticMoonLander">
+        <zone smin="0" smax="0" dmin="2" dmax="5" r="45" />
+        <pos x="1296.28" z="3630.27" a="0" />
+        <pos x="1667.59" z="3363.96" a="137" />
+        <pos x="2191.20" z="3466.82" a="274" />
+        <pos x="2598.00" z="3324.04" a="51" />
+        <pos x="2619.16" z="5276.12" a="188" />
+        <pos x="2921.65" z="7803.47" a="325" />
+        <pos x="5018.02" z="6972.17" a="102" />
+        <pos x="2828.03" z="3619.15" a="239" />
+        <pos x="1053.73" z="2577.61" a="16" />
+        <pos x="4067.62" z="5289.53" a="153" />
+        <pos x="2213.65" z="4836.33" a="290" />
+        <pos x="3025.64" z="6829.64" a="67" />
+        <pos x="4575.13" z="7627.18" a="204" />
+        <pos x="4686.30" z="5999.77" a="341" />
+        <pos x="4057.53" z="4272.96" a="118" />
+        <pos x="2387.61" z="3475.90" a="255" />
+        <pos x="963.47" z="3159.71" a="32" />
+        <pos x="3224.65" z="5109.91" a="169" />
+    </event>
+    <event name="StaticMoonUndercroft1"> <!-- base, south -->
+        <zone smin="0" smax="0" dmin="2" dmax="4" r="8" />
+        <pos x="4128" z="6724" a="0" y="21.4" />
+    </event>
+    <event name="StaticMoonUndercroft2"> <!-- base, east -->
+        <zone smin="0" smax="0" dmin="2" dmax="4" r="8" />
+        <pos x="4150" z="6746" a="0" y="21.4" />
+    </event>
+    <event name="StaticMoonUndercroft3"> <!-- base, north-east -->
+        <zone smin="0" smax="0" dmin="2" dmax="4" r="8" />
+        <pos x="4148" z="6782" a="0" y="21.4" />
+    </event>
+    <event name="StaticMoonUndercroft4"> <!-- base, south-west -->
+        <zone smin="0" smax="0" dmin="1" dmax="3" r="8" />
+        <pos x="4084" z="6728" a="0" y="21.4" />
+    </event>
+    <event name="StaticMoonUndercroft5"> <!-- crater floor, west -->
+        <zone smin="0" smax="0" dmin="2" dmax="5" r="25" />
+        <pos x="3983" z="6744" a="0" y="39.7" />
+    </event>
+    <event name="StaticMoonUndercroft6"> <!-- crater floor, south -->
+        <zone smin="0" smax="0" dmin="1" dmax="4" r="25" />
+        <pos x="4104" z="6715" a="0" y="39.7" />
+    </event>
+    <event name="StaticMoonUndercroft7"> <!-- crater floor, east -->
+        <zone smin="0" smax="0" dmin="1" dmax="4" r="30" />
+        <pos x="4181" z="6745" a="0" y="39.7" />
+    </event>
+    <event name="StaticMoonUndercroft8"> <!-- crater floor, north -->
+        <zone smin="0" smax="0" dmin="2" dmax="5" r="35" />
+        <pos x="4119" z="6773" a="0" y="39.7" />
+    </event>
+</eventposdef>

@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<playerspawnpoints>
+    <fresh>
+        <spawn_params>
+            <min_dist_infected>30</min_dist_infected>
+            <max_dist_infected>70</max_dist_infected>
+            <min_dist_player>65</min_dist_player>
+            <max_dist_player>150</max_dist_player>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+        </spawn_params>
+        <generator_params>
+            <grid_density>4</grid_density>
+            <grid_width>200</grid_width>
+            <grid_height>200</grid_height>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+        <group_params>
+            <enablegroups>true</enablegroups>
+            <groups_as_regular>true</groups_as_regular>
+            <lifetime>120</lifetime>
+            <counter>2</counter>
+        </group_params>
+        <generator_posbubbles>
+            <group name="Baseline">
+                <pos x="1720.0" z="8972.0" />
+            </group>
+            <group name="Depot6">
+                <pos x="1336.0" z="8347.0" />
+            </group>
+            <group name="Datum">
+                <pos x="1938.0" z="7901.0" />
+            </group>
+            <group name="GrandExchange">
+                <pos x="3094.0" z="7372.0" />
+            </group>
+            <group name="DeepVein">
+                <pos x="3937.0" z="7398.0" />
+            </group>
+            <group name="TheSpine">
+                <pos x="4999.0" z="7463.0" />
+            </group>
+            <group name="PioneersGate">
+                <pos x="6103.0" z="7079.0" />
+            </group>
+            <group name="Undercroft">
+                <pos x="4150.0" z="6886.0" />
+            </group>
+            <group name="Anchor">
+                <pos x="4775.0" z="6755.0" />
+            </group>
+            <group name="Sentry">
+                <pos x="5084.0" z="6563.0" />
+            </group>
+            <group name="Ballast">
+                <pos x="1346.0" z="6553.0" />
+            </group>
+            <group name="SilentWitness">
+                <pos x="2637.0" z="6408.0" />
+            </group>
+            <group name="Waystation">
+                <pos x="3443.0" z="6153.0" />
+            </group>
+            <group name="TheCrossing">
+                <pos x="4434.0" z="6134.0" />
+            </group>
+            <group name="TheNarrows">
+                <pos x="5219.0" z="5822.0" />
+            </group>
+            <group name="TheDrop">
+                <pos x="2382.0" z="5533.0" />
+            </group>
+            <group name="VanishingPoint">
+                <pos x="3470.0" z="5331.0" />
+            </group>
+            <group name="LastLight">
+                <pos x="4722.0" z="5535.0" />
+            </group>
+            <group name="FirstLight">
+                <pos x="1123.0" z="5420.0" />
+            </group>
+            <group name="AnnexB">
+                <pos x="1829.0" z="4989.0" />
+            </group>
+            <group name="Surveyor">
+                <pos x="4601.0" z="5094.0" />
+            </group>
+            <group name="Stasis">
+                <pos x="5723.0" z="5425.0" />
+            </group>
+            <group name="BlindFall">
+                <pos x="5328.0" z="5142.0" />
+            </group>
+            <group name="ProspectsDrift">
+                <pos x="2903.0" z="4640.0" />
+            </group>
+            <group name="Threshold">
+                <pos x="4070.0" z="4655.0" />
+            </group>
+            <group name="Antigone">
+                <pos x="2122.0" z="3976.0" />
+            </group>
+        </generator_posbubbles>
+    </fresh>
+    <hop>
+        <spawn_params>
+            <min_dist_infected>30.0</min_dist_infected>
+            <max_dist_infected>70.0</max_dist_infected>
+            <min_dist_player>25.0</min_dist_player>
+            <max_dist_player>70.0</max_dist_player>
+            <min_dist_static>0.5</min_dist_static>
+            <max_dist_static>2.0</max_dist_static>
+        </spawn_params>
+        <generator_params>
+            <grid_density>4</grid_density>
+            <grid_width>150</grid_width>
+            <grid_height>150</grid_height>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+        <group_params>
+            <enablegroups>false</enablegroups>
+            <groups_as_regular>true</groups_as_regular>
+            <lifetime>360</lifetime>
+            <counter>-1</counter>
+        </group_params>
+        <generator_posbubbles>
+            <group name="Baseline">
+                <pos x="1720.0" z="8972.0" />
+            </group>
+            <group name="Depot6">
+                <pos x="1336.0" z="8347.0" />
+            </group>
+            <group name="Datum">
+                <pos x="1938.0" z="7901.0" />
+            </group>
+            <group name="GrandExchange">
+                <pos x="3094.0" z="7372.0" />
+            </group>
+            <group name="DeepVein">
+                <pos x="3937.0" z="7398.0" />
+            </group>
+            <group name="TheSpine">
+                <pos x="4999.0" z="7463.0" />
+            </group>
+            <group name="PioneersGate">
+                <pos x="6103.0" z="7079.0" />
+            </group>
+            <group name="Undercroft">
+                <pos x="4150.0" z="6886.0" />
+            </group>
+            <group name="Anchor">
+                <pos x="4775.0" z="6755.0" />
+            </group>
+            <group name="Sentry">
+                <pos x="5084.0" z="6563.0" />
+            </group>
+            <group name="Ballast">
+                <pos x="1346.0" z="6553.0" />
+            </group>
+            <group name="SilentWitness">
+                <pos x="2637.0" z="6408.0" />
+            </group>
+            <group name="Waystation">
+                <pos x="3443.0" z="6153.0" />
+            </group>
+            <group name="TheCrossing">
+                <pos x="4434.0" z="6134.0" />
+            </group>
+            <group name="TheNarrows">
+                <pos x="5219.0" z="5822.0" />
+            </group>
+            <group name="TheDrop">
+                <pos x="2382.0" z="5533.0" />
+            </group>
+            <group name="VanishingPoint">
+                <pos x="3470.0" z="5331.0" />
+            </group>
+            <group name="LastLight">
+                <pos x="4722.0" z="5535.0" />
+            </group>
+            <group name="FirstLight">
+                <pos x="1123.0" z="5420.0" />
+            </group>
+            <group name="AnnexB">
+                <pos x="1829.0" z="4989.0" />
+            </group>
+            <group name="Surveyor">
+                <pos x="4601.0" z="5094.0" />
+            </group>
+            <group name="Stasis">
+                <pos x="5723.0" z="5425.0" />
+            </group>
+            <group name="BlindFall">
+                <pos x="5328.0" z="5142.0" />
+            </group>
+            <group name="ProspectsDrift">
+                <pos x="2903.0" z="4640.0" />
+            </group>
+            <group name="Threshold">
+                <pos x="4070.0" z="4655.0" />
+            </group>
+            <group name="Antigone">
+                <pos x="2122.0" z="3976.0" />
+            </group>
+        </generator_posbubbles>
+    </hop>
+    <travel>
+        <spawn_params>
+            <min_dist_infected>30.0</min_dist_infected>
+            <max_dist_infected>70.0</max_dist_infected>
+            <min_dist_player>25.0</min_dist_player>
+            <max_dist_player>70.0</max_dist_player>
+            <min_dist_static>0.5</min_dist_static>
+            <max_dist_static>2.0</max_dist_static>
+        </spawn_params>
+       <generator_params>
+            <grid_density>4</grid_density>
+            <grid_width>150</grid_width>
+            <grid_height>150</grid_height>
+            <min_dist_static>0</min_dist_static>
+            <max_dist_static>2</max_dist_static>
+            <min_steepness>-45</min_steepness>
+            <max_steepness>45</max_steepness>
+        </generator_params>
+        <group_params>
+            <enablegroups>false</enablegroups>
+            <groups_as_regular>true</groups_as_regular>
+            <lifetime>360</lifetime>
+            <counter>-1</counter>
+        </group_params>
+        <generator_posbubbles>
+            <group name="Baseline">
+                <pos x="1720.0" z="8972.0" />
+            </group>
+            <group name="Depot6">
+                <pos x="1336.0" z="8347.0" />
+            </group>
+            <group name="Datum">
+                <pos x="1938.0" z="7901.0" />
+            </group>
+            <group name="GrandExchange">
+                <pos x="3094.0" z="7372.0" />
+            </group>
+            <group name="DeepVein">
+                <pos x="3937.0" z="7398.0" />
+            </group>
+            <group name="TheSpine">
+                <pos x="4999.0" z="7463.0" />
+            </group>
+            <group name="PioneersGate">
+                <pos x="6103.0" z="7079.0" />
+            </group>
+            <group name="Undercroft">
+                <pos x="4150.0" z="6886.0" />
+            </group>
+            <group name="Anchor">
+                <pos x="4775.0" z="6755.0" />
+            </group>
+            <group name="Sentry">
+                <pos x="5084.0" z="6563.0" />
+            </group>
+            <group name="Ballast">
+                <pos x="1346.0" z="6553.0" />
+            </group>
+            <group name="SilentWitness">
+                <pos x="2637.0" z="6408.0" />
+            </group>
+            <group name="Waystation">
+                <pos x="3443.0" z="6153.0" />
+            </group>
+            <group name="TheCrossing">
+                <pos x="4434.0" z="6134.0" />
+            </group>
+            <group name="TheNarrows">
+                <pos x="5219.0" z="5822.0" />
+            </group>
+            <group name="TheDrop">
+                <pos x="2382.0" z="5533.0" />
+            </group>
+            <group name="VanishingPoint">
+                <pos x="3470.0" z="5331.0" />
+            </group>
+            <group name="LastLight">
+                <pos x="4722.0" z="5535.0" />
+            </group>
+            <group name="FirstLight">
+                <pos x="1123.0" z="5420.0" />
+            </group>
+            <group name="AnnexB">
+                <pos x="1829.0" z="4989.0" />
+            </group>
+            <group name="Surveyor">
+                <pos x="4601.0" z="5094.0" />
+            </group>
+            <group name="Stasis">
+                <pos x="5723.0" z="5425.0" />
+            </group>
+            <group name="BlindFall">
+                <pos x="5328.0" z="5142.0" />
+            </group>
+            <group name="ProspectsDrift">
+                <pos x="2903.0" z="4640.0" />
+            </group>
+            <group name="Threshold">
+                <pos x="4070.0" z="4655.0" />
+            </group>
+            <group name="Antigone">
+                <pos x="2122.0" z="3976.0" />
+            </group>
+        </generator_posbubbles>
+    </travel>
+</playerspawnpoints>
