@@ -29408,7 +29408,7 @@
     <type name="DuctTape">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -29420,7 +29420,7 @@
     <type name="bag_emsp">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -29444,7 +29444,7 @@
     <type name="bag_emsp_basic">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -29456,7 +29456,7 @@
     <type name="bag_emsp_standard">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -29480,7 +29480,7 @@
     <type name="BC_Accupower_Optic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29530,7 +29530,7 @@
     <type name="BC_HolosunHS507C_Optic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29568,7 +29568,7 @@
     <type name="BC_VortexAMG_UH1_Optic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29580,7 +29580,7 @@
     <type name="breach_dressing">
         <nominal>210</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>210</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
@@ -29617,7 +29617,7 @@
     <type name="electro_cradle">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29630,7 +29630,7 @@
     <type name="electrode_lattice">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29643,7 +29643,7 @@
     <type name="heatpacket_custom">
         <nominal>126</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>126</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29655,7 +29655,7 @@
     <type name="helmet_default">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29679,7 +29679,7 @@
     <type name="hydration_pack">
         <nominal>104</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>104</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -29779,7 +29779,7 @@
     <type name="MBM_MoonBuggy_wheel">
         <nominal>50</nominal>
         <lifetime>3888000</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29801,7 +29801,7 @@
     <type name="Moon_ACOG4xOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29827,7 +29827,7 @@
     <type name="Moon_ACOGOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29839,7 +29839,7 @@
     <type name="moon_airlockgoggles_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29851,7 +29851,7 @@
     <type name="moon_airlockgoggles_white">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29863,7 +29863,7 @@
     <type name="Moon_AK101">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29875,7 +29875,7 @@
     <type name="Moon_AK74">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29887,7 +29887,7 @@
     <type name="Moon_AKM">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29899,7 +29899,7 @@
     <type name="Moon_AKS74U">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29911,7 +29911,7 @@
     <type name="Moon_AmmoBox_00buck_10rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29923,7 +29923,7 @@
     <type name="Moon_AmmoBox_12gaBeanbag_10Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29935,7 +29935,7 @@
     <type name="Moon_AmmoBox_12gaRubberSlug_10Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29947,7 +29947,7 @@
     <type name="Moon_AmmoBox_12gaSlug_10Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29959,7 +29959,7 @@
     <type name="Moon_AmmoBox_22_50Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29971,7 +29971,7 @@
     <type name="Moon_AmmoBox_308Win_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -29997,7 +29997,7 @@
     <type name="Moon_AmmoBox_357_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30009,7 +30009,7 @@
     <type name="Moon_AmmoBox_380_35rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30021,7 +30021,7 @@
     <type name="Moon_AmmoBox_45ACP_25rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30033,7 +30033,7 @@
     <type name="Moon_AmmoBox_545x39_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30045,7 +30045,7 @@
     <type name="Moon_AmmoBox_545x39Tracer_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30057,7 +30057,7 @@
     <type name="Moon_AmmoBox_556x45_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30069,7 +30069,7 @@
     <type name="Moon_AmmoBox_556x45Tracer_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30081,7 +30081,7 @@
     <type name="Moon_AmmoBox_762x39_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30093,7 +30093,7 @@
     <type name="Moon_AmmoBox_762x39Tracer_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30105,7 +30105,7 @@
     <type name="Moon_AmmoBox_762x54_20Rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30129,7 +30129,7 @@
     <type name="Moon_AmmoBox_9x19_25rnd">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30167,7 +30167,7 @@
     <type name="moon_analgesicinjector">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30180,7 +30180,7 @@
     <type name="moon_antibioticinjector">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30207,7 +30207,7 @@
     <type name="Moon_Aug">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30219,7 +30219,7 @@
     <type name="Moon_AugShort">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30231,7 +30231,7 @@
     <type name="moon_bandage">
         <nominal>168</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>168</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
@@ -30244,7 +30244,7 @@
     <type name="moon_battery9v">
         <nominal>126</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>126</min>
         <quantmin>50</quantmin>
         <quantmax>100</quantmax>
@@ -30256,7 +30256,7 @@
     <type name="Moon_Bizon">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30268,7 +30268,7 @@
     <type name="moon_bonestabilizer">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30281,7 +30281,7 @@
     <type name="moon_breeches">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30293,7 +30293,7 @@
     <type name="moon_breeches_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30305,7 +30305,7 @@
     <type name="moon_cannabisseedcapsule">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30317,7 +30317,7 @@
     <type name="moon_canteen">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>10</quantmin>
         <quantmax>90</quantmax>
@@ -30329,7 +30329,7 @@
     <type name="moon_canteen2">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>10</quantmin>
         <quantmax>90</quantmax>
@@ -30341,7 +30341,7 @@
     <type name="moon_capripants">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30353,7 +30353,7 @@
     <type name="moon_carbattery">
         <nominal>34</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>34</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30365,7 +30365,7 @@
     <type name="moon_chestrig">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30377,7 +30377,7 @@
     <type name="moon_codeine">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -30390,7 +30390,7 @@
     <type name="moon_coif_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30402,7 +30402,7 @@
     <type name="moon_coif_white">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30414,7 +30414,7 @@
     <type name="Moon_Colt1911">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30426,7 +30426,7 @@
     <type name="moon_combatknife">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30438,7 +30438,7 @@
     <type name="moon_correctiveglasses">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30450,7 +30450,7 @@
     <type name="moon_crewpda_01">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30462,7 +30462,7 @@
     <type name="moon_crowbar">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30474,7 +30474,7 @@
     <type name="moon_cryogloves">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30486,7 +30486,7 @@
     <type name="Moon_CZ527">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30498,7 +30498,7 @@
     <type name="Moon_cz550">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30510,7 +30510,7 @@
     <type name="Moon_CZ61">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30522,7 +30522,7 @@
     <type name="Moon_CZ75">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30534,7 +30534,7 @@
     <type name="Moon_Deagle">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30546,7 +30546,7 @@
     <type name="moon_decongloves">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30558,7 +30558,7 @@
     <type name="Moon_Derringer_Black">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30570,7 +30570,7 @@
     <type name="moon_detoxinjector">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30583,7 +30583,7 @@
     <type name="moon_electronicrepairkit">
         <nominal>62</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>62</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -30596,7 +30596,7 @@
     <type name="moon_epinephrine">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30609,7 +30609,7 @@
     <type name="moon_epoxyputty">
         <nominal>84</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>84</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -30621,7 +30621,7 @@
     <type name="moon_evaboots_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30633,7 +30633,7 @@
     <type name="moon_evaboots_brown">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30645,7 +30645,7 @@
     <type name="moon_evaboots_green">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30657,7 +30657,7 @@
     <type name="moon_evaboots_grey">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30669,7 +30669,7 @@
     <type name="moon_excursionboots_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30723,7 +30723,7 @@
     <type name="Moon_FAMAS">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30736,7 +30736,7 @@
     <type name="moon_fieldautoclave">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -30749,7 +30749,7 @@
     <type name="moon_fieldcap_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30761,7 +30761,7 @@
     <type name="moon_fieldcap_white">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30773,7 +30773,7 @@
     <type name="moon_fieldshovel">
         <nominal>62</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>62</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30785,7 +30785,7 @@
     <type name="moon_filteringbottle">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30797,7 +30797,7 @@
     <type name="moon_firstaidkit">
         <nominal>62</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>62</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30811,7 +30811,7 @@
     <type name="moon_flashgrenade">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30823,7 +30823,7 @@
     <type name="moon_flashlight">
         <nominal>62</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>62</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30835,7 +30835,7 @@
     <type name="Moon_FNP45_MRDSOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30847,7 +30847,7 @@
     <type name="Moon_FNX45">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30859,7 +30859,7 @@
     <type name="moon_foodprocessor">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30885,7 +30885,7 @@
     <type name="moon_glareglasses_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30897,7 +30897,7 @@
     <type name="moon_glareglasses_blue">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30909,7 +30909,7 @@
     <type name="moon_glareglasses_green">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30921,7 +30921,7 @@
     <type name="moon_glareglasses_orange">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30933,7 +30933,7 @@
     <type name="Moon_Glock19">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30945,7 +30945,7 @@
     <type name="moon_gravypellets">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30967,7 +30967,7 @@
     <type name="Moon_HalliganBar">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30979,7 +30979,7 @@
     <type name="moon_handheldtransceiver">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -30991,7 +30991,7 @@
     <type name="Moon_HuntingOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31003,7 +31003,7 @@
     <type name="moon_hydrationcapsule">
         <nominal>104</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>104</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31015,7 +31015,7 @@
     <type name="moon_hydrationsachet">
         <nominal>168</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>168</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31027,7 +31027,7 @@
     <type name="Moon_IJ70">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31039,7 +31039,7 @@
     <type name="moon_immunebooster">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31052,7 +31052,7 @@
     <type name="moon_impactgoggles">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31064,7 +31064,7 @@
     <type name="Moon_Izh18">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31076,7 +31076,7 @@
     <type name="Moon_Izh18Shotgun">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31088,7 +31088,7 @@
     <type name="Moon_Izh43Shotgun">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31100,7 +31100,7 @@
     <type name="Moon_KashtanOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31112,7 +31112,7 @@
     <type name="Moon_KobraOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31124,7 +31124,7 @@
     <type name="moon_leadpipe">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31136,7 +31136,7 @@
     <type name="moon_leathersewingkit">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31148,7 +31148,7 @@
     <type name="Moon_LeeEnfield">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31160,7 +31160,7 @@
     <type name="Moon_LongHorn">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31172,7 +31172,7 @@
     <type name="moon_loretablet_01">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31184,7 +31184,7 @@
     <type name="Moon_Luger">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31210,7 +31210,7 @@
     <type name="Moon_M16">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31222,7 +31222,7 @@
     <type name="Moon_M4_LSP">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31234,7 +31234,7 @@
     <type name="Moon_M4_MPBttstck_White">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31246,7 +31246,7 @@
     <type name="Moon_M4_RISHndgrd_White">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31258,7 +31258,7 @@
     <type name="Moon_M68Optic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31270,7 +31270,7 @@
     <type name="Moon_Mag_1911_7Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>20</quantmin>
         <quantmax>100</quantmax>
@@ -31282,7 +31282,7 @@
     <type name="Moon_Mag_AK101_30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31294,7 +31294,7 @@
     <type name="Moon_Mag_AK74_30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31306,7 +31306,7 @@
     <type name="Moon_Mag_AK74_45Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -31318,7 +31318,7 @@
     <type name="Moon_Mag_AKM_30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31330,7 +31330,7 @@
     <type name="Moon_Mag_AKM_Drum75Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>40</quantmax>
@@ -31342,7 +31342,7 @@
     <type name="Moon_Mag_AKM_Palm30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31354,7 +31354,7 @@
     <type name="Moon_Mag_Aug_30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -31366,7 +31366,7 @@
     <type name="Moon_Mag_CMAG_10Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31378,7 +31378,7 @@
     <type name="Moon_Mag_CMAG_20Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31390,7 +31390,7 @@
     <type name="Moon_Mag_CMAG_30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31402,7 +31402,7 @@
     <type name="Moon_Mag_CMAG_40Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31414,7 +31414,7 @@
     <type name="Moon_Mag_CZ527_5Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>20</quantmin>
         <quantmax>100</quantmax>
@@ -31426,7 +31426,7 @@
     <type name="Moon_mag_cz550_10rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31438,7 +31438,7 @@
     <type name="Moon_Mag_CZ61_20Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31450,7 +31450,7 @@
     <type name="Moon_Mag_CZ75_15Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31462,7 +31462,7 @@
     <type name="Moon_Mag_Deagle_9Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>15</quantmin>
         <quantmax>100</quantmax>
@@ -31488,7 +31488,7 @@
     <type name="Moon_Mag_FAMAS_25Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -31501,7 +31501,7 @@
     <type name="Moon_Mag_FNX45_15Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31513,7 +31513,7 @@
     <type name="Moon_Mag_Glock_15Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31525,7 +31525,7 @@
     <type name="Moon_Mag_IJ70_8Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31537,7 +31537,7 @@
     <type name="Moon_Mag_LeeEnfield_10Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31549,7 +31549,7 @@
     <type name="Moon_Mag_Luger_8Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
@@ -31589,7 +31589,7 @@
     <type name="Moon_Mag_MKII_10Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>20</quantmin>
         <quantmax>100</quantmax>
@@ -31601,7 +31601,7 @@
     <type name="Moon_Mag_MP18_Drum32Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31613,7 +31613,7 @@
     <type name="Moon_mag_mp5_15rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -31625,7 +31625,7 @@
     <type name="Moon_mag_mp5_30rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31637,7 +31637,7 @@
     <type name="Moon_Mag_P1_8Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>25</quantmin>
         <quantmax>100</quantmax>
@@ -31649,7 +31649,7 @@
     <type name="Moon_Mag_PM73_15Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>30</quantmin>
         <quantmax>80</quantmax>
@@ -31661,7 +31661,7 @@
     <type name="Moon_Mag_PM73_25Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>30</quantmin>
         <quantmax>80</quantmax>
@@ -31673,7 +31673,7 @@
     <type name="Moon_mag_pp19_64rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -31685,7 +31685,7 @@
     <type name="Moon_Mag_Ruger1022_10Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31697,7 +31697,7 @@
     <type name="Moon_Mag_Ruger1022_15Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -31709,7 +31709,7 @@
     <type name="Moon_Mag_Ruger1022_30Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31721,7 +31721,7 @@
     <type name="Moon_Mag_Saiga_8Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>20</quantmin>
         <quantmax>100</quantmax>
@@ -31747,7 +31747,7 @@
     <type name="Moon_Mag_Scout_5Rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>20</quantmin>
         <quantmax>100</quantmax>
@@ -31771,7 +31771,7 @@
     <type name="Moon_mag_ump45_25rnd">
         <nominal>17</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -31823,7 +31823,7 @@
     <type name="Moon_Magnum">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31835,7 +31835,7 @@
     <type name="Moon_Magnum_Cylinder">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31847,7 +31847,7 @@
     <type name="Moon_Magnum_Ejector">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31859,7 +31859,7 @@
     <type name="moon_maintenancegloves">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31871,7 +31871,7 @@
     <type name="moon_marshalboots_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31883,7 +31883,7 @@
     <type name="moon_militarysweater">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31895,7 +31895,7 @@
     <type name="Moon_MKII">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31907,7 +31907,7 @@
     <type name="moon_morphine">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31920,7 +31920,7 @@
     <type name="Moon_Mosin9130">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31932,7 +31932,7 @@
     <type name="Moon_Mp133Shotgun">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31944,7 +31944,7 @@
     <type name="Moon_MP18">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31956,7 +31956,7 @@
     <type name="Moon_MP5_PlasticHndgrd">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31968,7 +31968,7 @@
     <type name="Moon_MP5k_StockBttstck">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31980,7 +31980,7 @@
     <type name="moon_nightsideboots_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -31992,7 +31992,7 @@
     <type name="moon_nutrientcapsule">
         <nominal>104</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>104</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32004,7 +32004,7 @@
     <type name="moon_nutrientgelsachet">
         <nominal>168</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>168</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -32041,7 +32041,7 @@
     <type name="moon_orienteeringcompass">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32053,7 +32053,7 @@
     <type name="moon_overboots_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32065,7 +32065,7 @@
     <type name="Moon_P1">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32077,7 +32077,7 @@
     <type name="moon_parenteraltopup">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -32090,7 +32090,7 @@
     <type name="moon_pda">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32102,7 +32102,7 @@
     <type name="moon_pepperseedcapsule">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32114,7 +32114,7 @@
     <type name="moon_pilotglasses">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32138,7 +32138,7 @@
     <type name="moon_pipewrench">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32150,7 +32150,7 @@
     <type name="moon_plasmasparkinitiator">
         <nominal>34</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>34</min>
         <quantmin>20</quantmin>
         <quantmax>100</quantmax>
@@ -32163,7 +32163,7 @@
     <type name="moon_platecarrierholster">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32175,7 +32175,7 @@
     <type name="moon_platecarrierpouches">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32187,7 +32187,7 @@
     <type name="Moon_PM73Rak">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32199,7 +32199,7 @@
     <type name="moon_protectorcase">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32237,7 +32237,7 @@
     <type name="moon_pumpkinseedcapsule">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32249,7 +32249,7 @@
     <type name="Moon_PUScopeOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32261,7 +32261,7 @@
     <type name="Moon_R12">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32273,7 +32273,7 @@
     <type name="moon_rangefinder">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32285,7 +32285,7 @@
     <type name="moon_rd704">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32297,7 +32297,7 @@
     <type name="moon_rd704_bttstck_aks">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32309,7 +32309,7 @@
     <type name="moon_rd704_bttstck_folding">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32321,7 +32321,7 @@
     <type name="moon_rd704_bttstck_plastic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32333,7 +32333,7 @@
     <type name="moon_rd704_mag">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>5</quantmin>
         <quantmax>50</quantmax>
@@ -32345,7 +32345,7 @@
     <type name="Moon_Repeater">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32357,7 +32357,7 @@
     <type name="moon_rope">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32369,7 +32369,7 @@
     <type name="Moon_Ruger1022">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32381,7 +32381,7 @@
     <type name="Moon_Saiga">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32393,7 +32393,7 @@
     <type name="moon_salinebag">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32406,7 +32406,7 @@
     <type name="moon_salinebagiv">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32487,7 +32487,7 @@
     <type name="Moon_Scout">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32499,7 +32499,7 @@
     <type name="moon_screwdriver">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32523,7 +32523,7 @@
     <type name="moon_securitygloves">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32535,7 +32535,7 @@
     <type name="moon_sewingkit">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -32547,7 +32547,7 @@
     <type name="Moon_sg5k">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32559,7 +32559,7 @@
     <type name="Moon_Shovel">
         <nominal>62</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>62</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32571,7 +32571,7 @@
     <type name="moon_skimask_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32583,7 +32583,7 @@
     <type name="moon_skimask_white">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32595,7 +32595,7 @@
     <type name="Moon_SKS">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32607,7 +32607,7 @@
     <type name="moon_sledgehammer">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32619,7 +32619,7 @@
     <type name="moon_smokegrenade_blue">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32631,7 +32631,7 @@
     <type name="moon_smokegrenade_white">
         <nominal>25</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>25</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32643,7 +32643,7 @@
     <type name="moon_sparkplug">
         <nominal>34</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>34</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32655,7 +32655,7 @@
     <type name="moon_sportshirt">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32667,7 +32667,7 @@
     <type name="moon_suitkitpack">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32715,7 +32715,7 @@
     <type name="moon_sweater">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32727,7 +32727,7 @@
     <type name="moon_sweater_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32739,7 +32739,7 @@
     <type name="Moon_T3NRDSOptic">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32751,7 +32751,7 @@
     <type name="moon_tetracycline">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>10</quantmin>
         <quantmax>50</quantmax>
@@ -32764,7 +32764,7 @@
     <type name="moon_thermalgloves">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32776,7 +32776,7 @@
     <type name="moon_thermalhood_black">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32788,7 +32788,7 @@
     <type name="moon_thermalhood_white">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32800,7 +32800,7 @@
     <type name="Moon_TLRLight">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32812,7 +32812,7 @@
     <type name="moon_tomatoseedcapsule">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32836,7 +32836,7 @@
     <type name="Moon_UKAssVest">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32858,7 +32858,7 @@
     <type name="moon_undervisorgoggles_clear">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32870,7 +32870,7 @@
     <type name="moon_undervisorgoggles_tinted">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32882,7 +32882,7 @@
     <type name="moon_universal_light">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32894,7 +32894,7 @@
     <type name="Moon_usg45">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32920,7 +32920,7 @@
     <type name="moon_vitamins">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>5</quantmin>
         <quantmax>20</quantmax>
@@ -32945,7 +32945,7 @@
     <type name="moon_weaponcleaningkit">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -32957,7 +32957,7 @@
     <type name="Moon_Winchester70">
         <nominal>8</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>8</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32969,7 +32969,7 @@
     <type name="moon_workgloves">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32981,7 +32981,7 @@
     <type name="moon_wrench">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -32993,7 +32993,7 @@
     <type name="moon_zucchiniseedcapsule">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33005,7 +33005,7 @@
     <type name="moongps">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33017,7 +33017,7 @@
     <type name="MoonRingCellMount">
         <nominal>76</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>76</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33029,7 +33029,7 @@
     <type name="nutrient_gel_pack">
         <nominal>104</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>104</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -33041,7 +33041,7 @@
     <type name="o2_cart">
         <nominal>420</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>420</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
@@ -33054,7 +33054,7 @@
     <type name="pda_day_212">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33066,7 +33066,7 @@
     <type name="pda_excursion_events">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33078,7 +33078,7 @@
     <type name="pda_refuge_chamber">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33090,7 +33090,7 @@
     <type name="pda_the_path">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33102,7 +33102,7 @@
     <type name="pda_vaporum_directive">
         <nominal>28</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33126,7 +33126,7 @@
     <type name="rich_regolith">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33198,7 +33198,7 @@
     <type name="spacesuit_pathfinder">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33210,7 +33210,7 @@
     <type name="spacesuit_pathfinder_blue">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33222,7 +33222,7 @@
     <type name="spacesuit_pathfinder_brown">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33234,7 +33234,7 @@
     <type name="spacesuit_pathfinder_gold">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33246,7 +33246,7 @@
     <type name="spacesuit_pathfinder_green">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33258,7 +33258,7 @@
     <type name="spacesuit_pathfinder_red">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33270,7 +33270,7 @@
     <type name="spacesuit_pathfinder_white">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33282,7 +33282,7 @@
     <type name="spacesuit_pathfinder_yellow">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33294,7 +33294,7 @@
     <type name="spacesuit_polaris">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33306,7 +33306,7 @@
     <type name="spacesuit_polaris_blue">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33318,7 +33318,7 @@
     <type name="spacesuit_polaris_brown">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33330,7 +33330,7 @@
     <type name="spacesuit_polaris_gold">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33342,7 +33342,7 @@
     <type name="spacesuit_polaris_green">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33354,7 +33354,7 @@
     <type name="spacesuit_polaris_red">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33366,7 +33366,7 @@
     <type name="spacesuit_polaris_white">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33378,7 +33378,7 @@
     <type name="spacesuit_polaris_yellow">
         <nominal>17</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>17</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33390,7 +33390,7 @@
     <type name="survey_vest">
         <nominal>28</nominal>
         <lifetime>14400</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>28</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33402,7 +33402,7 @@
     <type name="thermal_lining">
         <nominal>42</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>42</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
@@ -33415,7 +33415,7 @@
     <type name="total_parenteral_pack">
         <nominal>50</nominal>
         <lifetime>7200</lifetime>
-        <restock>1800</restock>
+        <restock>0</restock>
         <min>50</min>
         <quantmin>10</quantmin>
         <quantmax>100</quantmax>
